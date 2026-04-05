@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --vermelho-principal:#C41E3A;
+    --vermelho-secundario:#d38290;
+    --branco-puro:#FFFFFF;
+    --preto-puro:#000000;
+    --fonte-titulo:'Archivo Black',sans-serif;
+    --fonte-corpo:'roboto',sans-serif;
+
+}
+#menu{
+    width: 100%;
+    height: auto;
+    background-color: var(--vermelho-secundario);
+    display: flex;
+    align-items:center;
+    justify-content: center;
+
+
+}
+#menu img{
+    width: 50%;
+}
+#texto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    font-size: 40px;
+    font-family: var(--fonte-corpo);
+}
+#jogos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap:20px;
+}
+.caixajogo{
+    width: 80px;
+    height: 80px;
+    border: 1px solid var(--vermelho-principal);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--fonte-corpo);
+    color: var(--branco-puro);
+}
+@media (max-width:700px){
+    .caixajogo{
+        background-color: var(--vermelho-principal);
+   }
+   #texto p{
+    color: var(--preto-puro);
+   }
+}
+@media(min-width:701px){
+    .caixajogo{
+        background-color: var(--vermelho-secundario);
+    }
+    #texto p{
+        color: var(--vermelho-principal);
+    }
+}
